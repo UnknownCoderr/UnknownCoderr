@@ -20,7 +20,6 @@ I build and deploy the backend platforms behind international and continental ch
 ## 🚀 Featured Projects
 
 ### 🏟️ FASU Games 2026: Official Sports Management Platform
-**[Website](https://fasugames2026.eusf.org.eg/website)** · **[Registration Platform](https://fasugames2026.eusf.org.eg)**
 
 | 148 universities | 1,815 athletes | 294 matches | ~2,500 app downloads |
 |:---:|:---:|:---:|:---:|

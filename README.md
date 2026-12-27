@@ -1,72 +1,89 @@
 <h1 align="center">Hi 👋, I'm Ammar Wael</h1>
-<h3 align="center">Backend Developer | Node.js, Scalable REST APIs & System Design</h3>
+<h3 align="center">Node.js Backend Developer | Real-Time Systems, REST APIs & Salesforce Integration</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=unknowncoderr&label=Profile%20views&color=0e75b6&style=flat" alt="unknowncoderr" /> </p>
+<p align="center">
+  <a href="https://linkedin.com/in/awsaliem/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:ammarwael73@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/3mar.x_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=unknowncoderr&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+</p>
 
-- 🔭 I'm currently building **FASU Games 2026** — the official tournament management platform for universities across Africa
-- 🏢 Backend Developer (Salesforce Integration) at **Egyptian E-Learning University (EELU)**
-- 🌱 Focused on **Node.js, MongoDB, Redis, and backend system design**
-- 🏆 Best Employee 2026 (1st Place) — EELU
-- 📫 How to reach me: **ammarwael73@gmail.com**
+I build and deploy the backend platforms behind international and continental championships, from API design and real-time scoring to the Linux servers they run on.
+
+- 🏢 Backend Developer (Salesforce Integration) at **Egyptian E-Learning University (EELU)**, Feb 2025 – Present
+- 🏆 **Best Employee 2026** (1st Place), EELU
+- 🎓 B.Sc. in Computer Science, MSA University (2024)
 - 📍 Giza, Egypt
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/awsaliem/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="awsaliem" height="30" width="40" /></a>
-<a href="https://github.com/UnknownCoderr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="UnknownCoderr" height="30" width="40" /></a>
-<a href="https://instagram.com/3mar.x_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="3mar.x_" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages:</h3>
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a>
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-<a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a>
-</p>
-<hr></hr>
+## 🚀 Featured Projects
 
-<h3 align="left">Backend, Databases & Infra:</h3>
-<p align="left">
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-<a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a>
-<a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-</p>
-<hr></hr>
+### 🏟️ FASU Games 2026: Official Sports Management Platform
+**[Website](https://fasugames2026.eusf.org.eg/website)** · **[Registration Platform](https://fasugames2026.eusf.org.eg)**
 
-<h3 align="left">Security, Tools & Integrations:</h3>
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-<a href="https://www.salesforce.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/salesforce/salesforce-original.svg" alt="salesforce" width="40" height="40"/> </a>
-<a href="https://www.postman.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>
-<a href="https://jwt.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jwt/jwt-original.svg" alt="jwt" width="40" height="40"/> </a>
-</p>
+| 148 universities | 1,815 athletes | 294 matches | ~2,500 app downloads |
+|:---:|:---:|:---:|:---:|
 
-- **Auth & Security:** JWT, RBAC, bcrypt, Helmet, express-mongo-sanitize, Fail2Ban, SSL/TLS
-- **Background Processing & Messaging:** BullMQ, node-cron, Nodemailer, WebSockets
-- **Concepts:** Database Design, Caching, System Design, Microservices, Deployment & Linux Server Administration
+- Built the single backend serving the mobile app, public website and athlete registration platform
+- Developed registration, accreditation and multi-stage approval workflows with RBAC
+- Delivered real-time scores over WebSockets, Arabic/English/French support and MongoDB aggregation analytics
+- Managed production deployment: Nginx, SSL, automated backups and Fail2Ban
 
-<hr></hr>
+`Node.js` `Express.js` `MongoDB` `WebSockets` `Next.js`
 
-<h3 align="left">Featured Project:</h3>
+### 🏊 FISU World University Championship Finswimming: Live Scoring & Broadcast
+- Integrated **ALGE Timing**, so a touchpad hit records the athlete's time and ranking and streams them live to the mobile app
+- Built the live TV graphics: race overlays, swimmer lanes and results
+- Automated official heat sheets and result documents (PDF and Excel)
+- Designed the mobile app's complete UI/UX and visual assets
 
-**FASU Games 2026 — Official Sports Management Platform**
-Backend & Infrastructure for the official tournament platform powering FASU Games 2026, built in collaboration with the Ministry of Higher Education, Ministry of Youth and Sports, FASU, and EUSF. Includes athlete registration & accreditation, QR-code badges, multi-stage approval workflows, real-time scores via WebSockets, multilingual (AR/EN/FR) services, and MongoDB aggregation-powered analytics.
+`Node.js` `Express.js` `MongoDB` `Socket.IO` `PDFKit` `ExcelJS`
 
-<hr></hr>
+### 🧩 More Work
+| Project | Highlights | Stack |
+|---|---|---|
+| **Timesheet Management** | Caching, job queues, scheduled tasks, email notifications | Node.js, MongoDB, Redis, BullMQ |
+| **Certificate Management** | Approval automation and document traceability | Node.js, Salesforce SOAP API |
+| **Inventory Management** | Real-time tracking with barcode integration | Node.js, Express.js, MongoDB |
+| **EELU Website Refactoring** | Scalable architecture and central admin dashboard | Node.js, Express.js, Next.js, MongoDB |
+| **Handwriting Personality Analysis** | Graduation project, 70% accuracy, IEEE conference paper | Python, CNNs |
 
-<h3 align="left">Certifications:</h3>
+---
 
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=js,python,cs,cpp,php,html,css)
+
+**Backend & Databases**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis,nextjs)
+
+**DevOps & Tools**
+
+![DevOps](https://skillicons.dev/icons?i=linux,nginx,git,github,postman)
+
+- **APIs & Real-Time:** REST, Socket.IO, Salesforce SOAP API, ALGE Timing
+- **Background Jobs & Messaging:** BullMQ, node-cron, Nodemailer
+- **Security:** JWT, RBAC, bcrypt, Helmet, express-validator, express-mongo-sanitize, SSL/TLS, Fail2Ban
+- **Operations:** CI/CD, automated backups, Winston, Morgan
+- **Concepts:** Database Design, Caching, System Design, Microservices, Agile/Scrum
+
+---
+
+## 🏅 Recognition
+- Honored by **FISU** and **CMAS** for backend, live scoring and UI/UX work on the Finswimming Championship
+- Honored by **EELU** and the **Egyptian University Sports Federation** for backend work on FASU Games 2026
+
+## 📜 Certifications
 - Scrum Fundamentals Certified (SFC)
 - Microsoft Azure Data Fundamentals
 - Microsoft Azure AI Fundamentals
 
-<hr></hr>
+---
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/UnknownCoder"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="UnknownCoder" /></a></p><br><br>
+<p align="center">
+  <a href="https://www.buymeacoffee.com/UnknownCoder"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy me a coffee" /></a>
+</p>
